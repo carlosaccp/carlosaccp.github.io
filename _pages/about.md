@@ -10,7 +10,7 @@ redirect_from:
 
 I'm Carlos, a PhD student in Statistics at [Columbia University](https://www.columbia.edu/). Prior to my PhD, I completed an MSc in Mathematical Sciences at the [University of Oxford](https://www.ox.ac.uk/) and a BSc at [Imperial College London](http://imperial.ac.uk/), also in Mathematics. 
 
-I am a co-organiser of the [Columbia Statistics Student Seminar](/_pages/columbia-stats-student-seminar-2026-27.md) and the joint [Princeton/NYU/Columbia Seminar](https://sites.google.com/princeton.edu/jointseminar/home).
+I am a co-organiser of the [Columbia Statistics Student Seminar](/columbia-stats-student-seminar-2026-27.md) and the joint [Princeton/NYU/Columbia Seminar](https://sites.google.com/princeton.edu/jointseminar/home).
 
 Research
 ======
