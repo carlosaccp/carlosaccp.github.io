@@ -4,7 +4,7 @@ collection: publications
 permalink: /publication/adaoais
 excerpt: 'We introduce a new adaptive importance sampling algorithm that uses optimisation to adapt the proposal distribution to obtain a tighter envelope of the target distribution.'
 date: 18-07-2023
-venue: 'Preprint (submitted for publication)'
+venue: 'ArXiv preprint'
 paperurl: 'https://arxiv.org/abs/2307.09341'
 citation: 'C. A.C.C. Perello, Akyildiz, Ö. D. Adaptively Optimised Adaptive Importance Samplers, (2023).'
 ---
