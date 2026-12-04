@@ -171,8 +171,21 @@ Machine learning (ML) techniques are routinely used to derive insights, drive bu
 Rank the companies in the US stock market by size, and plot size against rank: the resulting curve has kept roughly the same shape for decades. We begin with Atlas-type models, systems of Brownian particles whose drifts and volatilities depend on their rank. We explain the condition on the drifts under which such a system settles into a stationary shape, which is a traveling wave in log size. We then modify the model to allow for births and deaths of particles at rank-dependent rates. In the large system limit, the Atlas system is described by a conservation law, and births and deaths add a reaction term. The resulting reaction-diffusion equation admits traveling wave solutions when the reaction term is bistable. In US market data the Atlas drift condition fails, but the reaction term is bistable and the traveling wave of the reaction-diffusion equation tracks the observed curve. No background in finance is assumed. Based on joint work with Caroline Smyth (Columbia College Class of 2026).
 </details>
 
+**Food:** Sapps
+
+**This week the seminar will be held in SSW room 903**
 
 ---
 
 ## December 9, 2026: [Yisha Yao](https://yishayao.github.io/)
-### Title: <span style="font-weight: normal;">TBA</span>
+### Title: <span style="font-weight: normal;">Guidance-Induced Activation of Score Estimation Errors in Diffusion Models
+</span>
+
+<details>
+<summary class="abstract-toggle"><u>Abstract</u></summary>
+Classifier-free guidance (CFG) combines conditional and unconditional score estimates to steer diffusion sampling. In unconditional- or conditional-only diffusion, a score estimate can contain an error component that makes no instantaneous contribution to the evolution of marginals, referred to as \emph{weighted-solenoidal} component.  Since the guided density in CFG generally differs from the conditional and unconditional densities, the weighted-solenoidal error component can affect marginal evolution under guidance. We call this mechanism \emph{guidance-induced error activation}.
+Using a weighted Helmholtz–Hodge decomposition, we identify the activated error field, derive an exact identity that characterizes when activation vanishes, and quantify the field’s magnitude. At each fixed noise time, the activated error field varies continuously with guidance strength. Its first-order variation in the weak sense has two contributions: one from reweighting the conditional and unconditional weighted-solenoidal errors, and the other from the change in the guided density.
+For finite score errors, ODE characteristic and SDE Feynman--Kac representations connect error activation to generated densities. In the special case of Gaussian mixture, we show that the activated error can account for most of the KL divergence between learned-score and exact-score CFG sampling at large guidance strengths.
+Controlled Gaussian- and Gamma-mixture experiments support our theoretical results. These findings point to a possible explanation for sample degradation at large guidance strengths. They also motivate filtering score estimates to remove its weighted-solenoidal component. Ideal filtering eliminates activation, and qualitative CIFAR-10 comparisons suggest that such filtering can help preserve object structure under strong guidance. These results identify a mechanism through which guidance changes how score errors affect CFG sampling.
+</details>
+
