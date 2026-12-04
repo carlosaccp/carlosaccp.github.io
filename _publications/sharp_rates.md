@@ -4,7 +4,7 @@ collection: publications
 permalink: /publication/sharp-asymptotics-regularised-ot
 excerpt: 'We study sharp small-regularisation asymptotics for a unified family of regularised optimal transport problems, including entropic and $L^p$-regularised optimal transport.'
 date: 20-07-2026
-venue: 'ArXiV preprint'
+venue: 'ArXiv preprint'
 paperurl: 'https://arxiv.org/abs/2607.18191'
 citation: 'C. Cardoso-Perelló, A. González-Sanz, M. Nutz. Sharp Asymptotics for Regularised Optimal Transport, (2026+). ArXiv preprint 2607.18191.'
 ---
