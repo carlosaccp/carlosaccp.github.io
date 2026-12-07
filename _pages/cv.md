@@ -36,6 +36,7 @@ A full list of publications and articles is available [here](https://carlosaccp.
 Talks & Presentations
 ------
 - Jan 2027: "First and second order fluctuations in sparse optimal transport", CUNEF, Madrid (upcoming).
+- Dec 2026: "Diffusion models & how to generate images from data", Columbia Math x AI seminar. [Slides](https://carlosaccp.github.io/files/diffusion_talk)
 - Nov 2026: "Sharp asymptotics for regularised optimal transport", [3rd Workshop on Gradient Flows for Sampling, Inference, and Learning](https://gradientflows.com/) (poster).
 - Nov 2026: "On the KLS conjecture", Columbia University, Markov Diffusion Processes Seminar.
 - Nov 2026: "The exponential time hypothesis and random SAT", Columbia University, Probability Learning Seminar.
