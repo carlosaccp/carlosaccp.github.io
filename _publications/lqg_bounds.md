@@ -5,8 +5,8 @@ permalink: /publication/improved-lqg-bounds
 excerpt: 'We improve some LQG dimension bounds using concentration of annular GFF events.'
 date: 04-12-2026
 venue: 'ArXiv preprint'
-paperurl: ''
-citation: 'C. Cardoso-Perelló, A. Contreras-Hip. Improved bounds for the Hausdorff dimension of Liouville quantum gravity, (2026+).'
+paperurl: 'https://arxiv.org/abs/2612.08222'
+citation: 'C. Cardoso-Perelló, A. Contreras-Hip. Improved bounds for the Hausdorff dimension of Liouville quantum gravity, (2026+). Arxiv preprint 2612.08222.'
 ---
 
 We establish strict improvements to the bounds of Gwynne
