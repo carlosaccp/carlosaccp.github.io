@@ -189,3 +189,4 @@ For finite score errors, ODE characteristic and SDE Feynman--Kac representations
 Controlled Gaussian- and Gamma-mixture experiments support our theoretical results. These findings point to a possible explanation for sample degradation at large guidance strengths. They also motivate filtering score estimates to remove its weighted-solenoidal component. Ideal filtering eliminates activation, and qualitative CIFAR-10 comparisons suggest that such filtering can help preserve object structure under strong guidance. These results identify a mechanism through which guidance changes how score errors affect CFG sampling.
 </details>
 
+**Food:** Massawa
